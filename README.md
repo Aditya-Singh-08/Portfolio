@@ -15,10 +15,8 @@ const projectLinks = {
 
 The corresponding “Live demo” shortcuts are already on each project card. The site displays them as pending until each URL is set.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-1. Create a GitHub repository for the portfolio and push this folder to its `main` or `master` branch.
-2. In the repository settings, open **Pages** and choose **GitHub Actions** as the build and deployment source.
-3. The `Deploy portfolio to GitHub Pages` workflow will publish each push. The deployment job shows the published URL.
+This repository is configured to publish through GitHub Actions. A push to `main` or `master` runs the `Deploy portfolio to GitHub Pages` workflow and updates the live site: <https://aditya-singh-08.github.io/Portfolio/>.
 
 The resume lists a personal email address and phone number. They are not included in this public site. Add contact details only if you want them published.
