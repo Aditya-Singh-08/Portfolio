@@ -1,6 +1,6 @@
 // Add the live URL for each project when it is available.
 const projectLinks = {
-  claims: "",
+  claims: "https://medcheck-cancer-claim-verifier-uwcgw6w22q3btep5pjjmet.streamlit.app/",
   roads: "",
 };
 
